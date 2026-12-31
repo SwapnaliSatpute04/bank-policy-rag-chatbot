@@ -13,17 +13,6 @@ The PDF in this repo is a made-up sample for practice. All numbers are fictional
 ## Tech
 Python, LangChain, Google Gemini (embeddings and LLM), InMemoryVectorStore
 
-## How to run
-1. Create and start a virtual environment:
-   - python -m venv venv
-   - venv\Scripts\activate
-2. Install the libraries:
-   - python -m pip install langchain-community langchain-google-genai langchain-text-splitters pypdf python-dotenv
-3. Copy `.env.example` to a new file named `.env` and add your Gemini API key
-4. Put your PDF at `data/bank_policy.pdf`
-5. Run once: python ingest.py
-6. Start the chatbot: python chat.py
-
 ## Features
 - Answers only from the document (no made-up answers)
 - Shows source page numbers
